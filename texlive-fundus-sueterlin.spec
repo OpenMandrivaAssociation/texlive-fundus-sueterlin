@@ -1,9 +1,9 @@
 Name:		texlive-fundus-sueterlin
 Version:	26030
-Release:	2
+Release:	3
 Summary:	Sutterlin
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/fundus/suetterl
+URL:		https://tug.org/texlive/
 License:	LPPL1.3
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/fundus-sueterlin.r%{version}.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/fundus-sueterlin.doc.r%{version}.tar.xz
